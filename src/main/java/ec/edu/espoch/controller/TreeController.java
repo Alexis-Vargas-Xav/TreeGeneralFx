@@ -1,5 +1,7 @@
-package ec.edu.espoch.ejemploarbolbinario;
+package ec.edu.espoch.controller;
 
+import ec.edu.espoch.modelo.ArbolGeneral;
+import ec.edu.espoch.modelo.Nodo;
 import javafx.fxml.FXML;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;

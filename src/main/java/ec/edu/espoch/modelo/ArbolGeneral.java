@@ -1,4 +1,4 @@
-package ec.edu.espoch.ejemploarbolbinario;
+package ec.edu.espoch.modelo;
 
 import java.util.LinkedList;
 import java.util.Queue;

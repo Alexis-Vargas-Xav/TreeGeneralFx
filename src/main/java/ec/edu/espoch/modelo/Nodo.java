@@ -1,4 +1,4 @@
-package ec.edu.espoch.ejemploarbolbinario;
+package ec.edu.espoch.modelo;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -9,7 +9,11 @@ module com.espoch.arbolgeneral {
     requires org.kordamp.bootstrapfx.core;
     requires eu.hansolo.tilesfx;
 
-    opens ec.edu.espoch.ejemploarbolbinario to javafx.fxml;
+    opens ec.edu.espoch.app to javafx.fxml;
 
-    exports ec.edu.espoch.ejemploarbolbinario;
+    exports ec.edu.espoch.app;
+    exports ec.edu.espoch.controller;
+    opens ec.edu.espoch.controller to javafx.fxml;
+    exports ec.edu.espoch.modelo;
+    opens ec.edu.espoch.modelo to javafx.fxml;
 }
